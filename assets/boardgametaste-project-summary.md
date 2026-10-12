@@ -66,6 +66,17 @@ BoardgameTaste เป็นเว็บค้นหาบอร์ดเกม �
 
 ## ข้อความสั้นสำหรับแนบผลงาน
 
+### ผลงานอื่นที่คงไว้บน Portfolio
+
+| ผลงาน | Stack ตาม Portfolio เดิม | ขอบเขต |
+| --- | --- | --- |
+| ShrimpVision | Python, Flask, YOLO, Render | ตรวจจับและนับลูกกุ้งจากภาพ/วิดีโอ พร้อมเปรียบเทียบโมเดล |
+| Leaf Classification Web Service | Python, Streamlit, PyTorch, CLIPSeg, ViT/DINOv2, Scikit-learn | แยกบริเวณใบไม้และจำแนกลักษณะใบ |
+| MU Course Review | Python, Streamlit, Google Sheets, gspread | รีวิวรายวิชา บัญชีผู้ใช้ และขั้นตอนตรวจอนุมัติรีวิว |
+| Portfolio | Jekyll, HTML, SCSS, GitHub Pages | โปรไฟล์ ประวัติการศึกษา ช่องทางติดต่อ Resume และลิงก์ผลงาน |
+
+นำ A.V.A และ Slave Online Card Game ออกจากรายการแสดงบน Portfolio ตามคำขอ ไม่ได้ลบ repository หรือปิดบริการเกมเดิม
+
 **BoardgameTaste — Full-stack board game discovery platform.** Built with TypeScript, React, Next.js, Supabase and Cloudflare Workers. Features include filtered discovery, saved collections, play logging, privacy-controlled profiles, and downloadable social cards. Integrates BoardGameGeek data with caching and background hydration, supported by automated UI and API tests. Developed using AI-assisted tools including Codex and Claude Code.
 
 ข้อมูลประวัติการศึกษาและผลงานอื่นบน Portfolio คงตามข้อมูลเดิมของเจ้าของ ไม่ได้ตรวจยืนยันผลการทดลองของโครงการอื่นใหม่ในรอบนี้
