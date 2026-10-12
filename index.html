@@ -6,7 +6,7 @@ layout: default
 
 <p>
   I am Anucha Saelee, a Mathematics graduate from Mahidol University with hands-on
-  project experience in computer vision, machine learning, Streamlit/Flask web
+  project experience in computer vision, machine learning, full-stack TypeScript, and Streamlit/Flask web
   applications, and deployment-ready AI tools.
 </p>
 
@@ -20,7 +20,7 @@ layout: default
 
 <h2>Skills</h2>
 
-<p><strong>Programming Languages:</strong> Python, SQL</p>
+<p><strong>Programming Languages:</strong> Python, SQL, TypeScript</p>
 <p><strong>ML Ops/DevOps:</strong> GitHub Actions, Docker, MLflow, FastAPI</p>
 <p><strong>Machine Learning:</strong> TensorFlow, Keras, PyTorch, Scikit-learn (SVM, Random Forest, Ensemble, PCA), Linear Regression, Naive Bayes, k-NN, Decision Trees, YOLO, CLIPSeg, ViT, Q-Learning</p>
 <p><strong>Other:</strong> Streamlit, HTML, CSS, AI-assisted development with Codex and Claude Code</p>
@@ -36,7 +36,8 @@ layout: default
 
 <hr>
 
-<h2>Projects</h2>
+<h2>Selected projects</h2>
+<p>Practical AI and web applications, with live demos, source code, and implementation details.</p>
 
 <hr>
 
@@ -110,48 +111,19 @@ layout: default
   <a href="https://review-test-2.streamlit.app/">Live demo</a>
 </p>
 
-<h3>A.V.A - Thailand Summer Jam 2026</h3>
-<p>
-  <strong>Godot-based 2D action roguelite submitted to Thailand Summer Jam 2026.</strong>
-</p>
-<p>
-  <img
-    class="project-screenshot"
-    src="assets/img/ava-game.png"
-    alt="A.V.A game start screen from Thailand Summer Jam 2026"
-  >
-</p>
+<h3 id="boardgametaste">BoardgameTaste</h3>
+<p><strong>A full-stack board game discovery and personal collection platform.</strong></p>
+<p>Find games for your group, manage a saved collection, log game nights, and share a privacy-controlled player profile.</p>
 <ul>
-  <li>Developed exploration areas, combat rooms, NPC interactions, dialogue sequences, and cutscenes.</li>
-  <li>Implemented player movement, health, knockback, camera shake, auto-target combat, projectiles, enemies, elites, and multi-phase bosses.</li>
-  <li>Built run-based systems including waves, coins, shop upgrades, perks, relics, rewards, stat calculation, and save/load management.</li>
-  <li>Ranked #53 in Creativity and #54 in Aesthetics out of 133 submissions, with overall rank #68.</li>
+  <li>Built searchable game discovery with player count, duration, complexity, category and mechanic filters, sorting, and multiple result layouts.</li>
+  <li>Implemented accounts, saved-game statuses, independent profile pins, play history, and recommendations with explanations.</li>
+  <li>Integrated BoardGameGeek XML API data with a searchable catalog, cached responses, and background detail hydration.</li>
+  <li>Implemented customizable PNG social cards with game covers and a profile QR code; private profiles omit the profile QR code.</li>
+  <li>Deployed static assets and a thin API gateway to Cloudflare Workers, with Supabase PostgreSQL, Auth, Storage and row-level security.</li>
+  <li>Added automated tests, public-page metadata, sitemaps, and Google Search Console verification.</li>
 </ul>
-<p>
-  <strong>Tech:</strong> Godot, GDScript<br>
-  <a href="https://github.com/anucha143/new-gamejam-2026">Repository</a> |
-  <a href="https://shinchan143.itch.io/ava">Play on itch.io</a>
-</p>
-
-<h3>Slave Online Card Game</h3>
-<p>
-  <strong>Real-time multiplayer web-based card game built with React, Firebase
-  Firestore, and Tailwind CSS.</strong>
-</p>
-<p>
-  <img
-    class="project-screenshot"
-    src="assets/img/slave-online-card-game.png"
-    alt="Slave Online Card Game multiplayer gameplay screen"
-  >
-</p>
-<ul>
-  <li>Built room creation, private room codes, and Firebase Firestore synchronization.</li>
-  <li>Implemented turn validation, card ranking, pass system, King Down, reverse flow, and auto-exchange rules.</li>
-  <li>Designed responsive UI with playable-card hints, auto-select helpers, player roles, avatars, and round summaries.</li>
-</ul>
-<p>
-  <strong>Tech:</strong> React, Firebase, Tailwind CSS<br>
-  <a href="https://github.com/anucha143/slave_card_game/tree/v3">Repository</a> |
-  <a href="https://slave-card-game-online.onrender.com/">Live demo</a>
-</p>
+<p><strong>Tech:</strong> TypeScript, React 19, Next.js 16, Tailwind CSS 4, Base UI, Supabase, PostgreSQL, Cloudflare Workers, BGG XML API, Vitest, Playwright</p>
+<p><a href="https://boardgametaste-free.anucha143.workers.dev/en/">Visit BoardgameTaste</a> |
+<a href="https://github.com/anucha143/boardgame-taste">Repository</a> |
+<a href="assets/boardgametaste-project-summary.md" download>Download project summary</a></p>
+<p><small>Developed with AI-assisted tooling, including Codex and Claude Code. This is a personal software project, not an official BoardGameGeek product.</small></p>
